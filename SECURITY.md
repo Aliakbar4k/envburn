@@ -10,4 +10,4 @@
 
 ## Reporting a Vulnerability
 
-Please **do not** open a public GitHub issue for security vulnerabilities. Report privately via [GitHub Security Advisories](https://github.com/Aliakbar4k/envburn/security/advisories/new).
+Please **do not** open a public GitHub issue for security vulnerabilities. Report privately via [GitHub Security Advisories](https://github.com/cybery7/envburn/security/advisories/new).

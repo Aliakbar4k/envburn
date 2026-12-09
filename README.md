@@ -1,6 +1,6 @@
 # EnvBurn
 
-[![CI & Security](https://github.com/Aliakbar4k/envburn/actions/workflows/ci.yml/badge.svg)](https://github.com/Aliakbar4k/envburn/actions/workflows/ci.yml)
+[![CI & Security](https://github.com/cybery7/envburn/actions/workflows/ci.yml/badge.svg)](https://github.com/cybery7/envburn/actions/workflows/ci.yml)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](./LICENSE)
 
@@ -48,7 +48,7 @@ sequenceDiagram
 ### Local Development
 
 ```bash
-git clone https://github.com/Aliakbar4k/envburn.git
+git clone https://github.com/cybery7/envburn.git
 cd envburn
 npm install
 npm run dev
